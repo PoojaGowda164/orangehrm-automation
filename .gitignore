@@ -1,0 +1,36 @@
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+target/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Maven
+*.jar
+*.war
+*.class
+dependency-reduced-pom.xml
+
+# Build artifacts
+bin/
+build/
+dist/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+
+# Test reports
+test-results/
+reports/
